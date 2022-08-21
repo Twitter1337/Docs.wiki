@@ -332,7 +332,7 @@ Jika `notes == "React"` kondisi yang dinyatakan tidak sesuai/False maka peryataa
 Perualangan dalam bahasa pemrograman berfungsi menyuruh komputer melakukan sesuatu secara berulang-ulang. Perualangan dalam bahasa pemrograman python, yaitu perulangan dengan `for` dan `while`.
 
 
-Perulangan `for` disebut counted loop (perulangan yang terhitung), sementara perulangan `while` disebut uncounted loop (perulangan yang tak terhitung). Perbedaannya adalah perulangan `for` biasanya digunakan untuk mengulangi kode yang sudah diketahui banyak perulangannya. Sementara `while` untuk perulangan yang memiliki syarat dan tidak tentu berapa banyak perulangannya.
+Perulangan for disebut counted loop (perulangan yang terhitung), sementara perulangan while disebut uncounted loop (perulangan yang tak terhitung). Perbedaannya adalah perulangan for biasanya digunakan untuk mengulangi kode yang sudah diketahui banyak perulangannya. Sementara while untuk perulangan yang memiliki syarat dan tidak tentu berapa banyak perulangannya.
 
 - **Perulangan For**
 
