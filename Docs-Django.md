@@ -18,7 +18,7 @@ Mulailah dengan Django!
 
 Apa itu Django?
 
-Django adalah sebuah kerangka kerja full-stack untuk membuat aplikasi web dengan menggunakan bahasa pemrograman python. Yang dimaksud dengan full-stack adalah developer dapat membuat website dengan back-end maupun front-end dari web developer tersebut hanya bisa developer bangun hanya dengan Django.
+Django adalah sebuah kerangka kerja full-stack untuk membuat aplikasi web dengan menggunakan bahasa pemrograman python. Yang dimaksud dengan full-stack adalah developer dapat membuat website dengan back-end maupun front-end dari lingkup web developer tersebut ini hanya bisa developer bangun menggunakan Django.
 
 Django adalah kerangka kerja python web tingkat tinggi yang dapat dengan cepat melakukan pengembangan aplikasi dan memiliki desain pragmatis yang bersih. Django dapat membuat proses pengembangan aplikasi menjadi lebih mudah, cepat dan menghemat penggunaan kode.
 
