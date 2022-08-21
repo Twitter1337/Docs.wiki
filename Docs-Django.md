@@ -22,8 +22,6 @@ Django adalah sebuah kerangka kerja full-stack untuk membuat aplikasi web dengan
 
 Django adalah kerangka kerja python web tingkat tinggi yang dapat dengan cepat melakukan pengembangan aplikasi dan memiliki desain pragmatis yang bersih. Django dapat membuat proses pengembangan aplikasi menjadi lebih mudah, cepat dan menghemat penggunaan kode.
 
-Django pertamakali diluncurkan oleh Simon Willison dan Adrian Holovaty pada tahun 2003 untuk membuat webstie berita (newspaper). Nama Django diambil dari nama seorang gitaris asal Belgia dan Pranciss, yaitu Django Reinhardt.
-
 ## **Kelebihan dan Kekurangan Django framework**
 
 - **Kelebihan**
@@ -32,13 +30,13 @@ Django ditulis menggunakan bahasa pemrograman python yang menekankan pada keterb
 
 Django sudah menggunakan pendekatan “batteries included” yang artinya Django mempunyai semua hal yang diperlukan untuk mengembangkan sistem secara lengkap serta menyelesaikan tugas-tugas umum dalam pengembangan seperti user authentication, URL routing, database schema migration, dan sebagainya.
 
-Fitur keamanan internal yang disediakan oleh Django framewrok dapat membantu pihak pengembang untuk melindungi aplikasi mereka dari berbagai macam serangan.
+Fitur keamanan internal yang disediakan oleh Django framework dapat membantu pihak pengembang untuk melindungi aplikasi mereka dari berbagai macam serangan.
 
 - **Kekurangan**
 
 Kekurangan Django adalah tidak adanya coding conventions atau gaya penulisan. Dibandingkan bahasa pemrograman lain yang memiliki prinsip dapat diikuti oleh pengembang untuk mengembangkan web. Jadi akan sulit untuk pengembang baru untuk masuk ke dalam tim.
 
-Django framework tidak cocok untuk projek kecil yang hanya membutuhkan beberapa fungsi dan requirements saja karena Django menggunakan banyak library yang sekali dijalankan akan memanggil banyak kode sehingga itu membutuhkan waktu dan bandhwidth yang lumayan besar.
+Django framework tidak cocok untuk proyek kecil yang hanya membutuhkan beberapa fungsi dan requirements saja karena Django menggunakan banyak library yang sekali dijalankan akan memanggil banyak kode sehingga itu membutuhkan waktu dan bandwidth yang lumayan besar.
 
 ## **Hal-hal yang akan kita pelajari di antaranya sebagai berikut:**
 
@@ -84,7 +82,7 @@ Membuat django project...
 ```
 django-admin startproject Docs
 ```
-Catatan... `Docs` merupakan nama dari django project milik kita.
+Catatan, Docs merupakan nama dari django project milik kita.
 
 ![Django](https://user-images.githubusercontent.com/90345801/183495189-928a6870-3854-485e-9f26-c902e06a5344.png)
 
@@ -179,7 +177,7 @@ Membuat django app...
 django-admin startapp DocsApp
 ```
 
-Catatan... `DocsApp` merupakan nama dari django app milik kita.
+Catatan, DocsApp merupakan nama dari django app milik kita.
 
 ![Django](https://user-images.githubusercontent.com/90345801/183499188-a0224789-f0cc-4e07-bc17-a3e8071cf31c.png)
 
@@ -601,4 +599,4 @@ def about(request):
 
 ## **Didokumentasi oleh 1337Syndicate**
 
-Dokumentasi merupakan cara kita untuk membantu diri kita dalam menyelesaikan suatu masalah. Misalnya ketika kita lupa bagaimana penulisan sintaks, struktur, logika dan penyelesaian masalah, maka dari itu dokumentasi berperan penting untuk membantu diri kita, ini adalah cara kita untuk membantu diri kita dalam menyelesaikan masalah.
+> Dokumentasi merupakan cara kita untuk membantu diri kita. Ini adalah cara kita untuk membantu diri kita dalam menyelesaikan suatu masalah.
