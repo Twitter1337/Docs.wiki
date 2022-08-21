@@ -38,7 +38,7 @@ Kekurangan Django adalah tidak adanya coding conventions atau gaya penulisan. Di
 
 Django framework tidak cocok untuk proyek kecil yang hanya membutuhkan beberapa fungsi dan requirements saja karena Django menggunakan banyak library yang sekali dijalankan akan memanggil banyak kode sehingga itu membutuhkan waktu dan bandwidth yang lumayan besar.
 
-## **Hal-hal yang akan kita pelajari di antaranya sebagai berikut:**
+## **Lingkungan Django**
 
 - Menginstal Django framework
 - Membuat Django Project
