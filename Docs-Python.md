@@ -5,7 +5,7 @@ Didokumentasi oleh 1337Syndicate.
 #
 ## **Pengenalan Python**
 
-Python merupakan bahasa pemrograman tingkat tinggi yang diracik oleh Guido van Rossum. Python memiliki sintaks yang mudah dibaca manusia, memiliki banyak fungsi - fungsi matematis dan juga statistis yang cocok digunakan dalam bidang artificial intelligence, machine learning, deep learning dan lain sebagainya.
+Python merupakan bahasa pemrograman tingkat tinggi yang diracik oleh Guido van Rossum. Python memiliki sintaks yang mudah dibaca manusia, memiliki banyak fungsi-fungsi matematis dan juga statistis yang cocok digunakan dalam bidang artificial intelligence, machine learning, deep learning dan lain sebagainya.
 
 ## **Memahami Aturan Penulisan Sintaks**
 
@@ -13,7 +13,7 @@ Aturan penulisan sintaks pada python terbagi menjadi beberapa sub bahasan; mulai
 
 - **Penulisan Statement**
 
-Statement adalah sebuah intruksi atau kalimat perintah yang akan dieksekusi oleh komputer. Penulisan satu statement tidak diakhiri dengan tanda titik - koma ( `;` ). Sedangkan, bila kita ingin menulis lebih dari satu statement dalam satu baris, maka kita harus memisahkannya dengan titik - koma ( `;` ).
+Statement adalah sebuah intruksi atau kalimat perintah yang akan dieksekusi oleh komputer. Penulisan satu statement tidak diakhiri dengan tanda titik - koma ( `;` ). Sedangkan, bila kita ingin menulis lebih dari satu statement dalam satu baris, maka kita harus memisahkannya dengan titik-koma ( `;` ).
 
 - **Penulisan String**
 
@@ -21,7 +21,7 @@ String adalah teks atau kumpulan dari karakter. String dalam pemrograman biasany
 
 - **Penulisan Case**
 
-Sintaks python bersifat case sensitive, artinya teks dari `kodeini` dan `KodeIni` dibedakan.
+Sintaks python bersifat case sensitive, artinya teks dari `Notes` dan `notes` dibedakan.
 
 - **Penulisan Blok**
 
@@ -78,13 +78,13 @@ Cara mengisi nilai variabel ditentukan dengan jenis datanya, misalkan untuk tipe
 Contohnya
 
 ```
-kode = "React, Django, MongoDB"
-lab = 1337
-print(kode)
-print(lab)
+notes = "Developer Docs and Pentesters."
+notes_ = 1337
+print(notes)
+print(notes_)
 ```
 
-Larutan `kode` dan `lab` merupakan variabel dari tipe data string `"React, Django, MongoDB"` dan tipe data integer `1337`.
+Lingkungan `notes` dan `notes_` merupakan variabel dari tipe data string `"Developer Docs and Pentesters."` dan tipe data integer `1337`.
 
 Python akan secara otomatis mengenali jenis data atau tipe data yang disimpan dalam sebuah variabel.
 
@@ -92,14 +92,15 @@ Untuk memeriksa tipe data pada suatu variabel, kita bisa menggunakan fungsi `typ
 
 Contohnya
 ```
->>> kode = "React, Django, MongoDB"
->>> lab = 1337
->>> type(kode)
+>>> notes = "Developer Docs and Pentesters."
+>>> notes_ = 1337
+>>> type(notes)
 <class 'str'>
->>> type(lab)
+>>> type(notes_)
+<class 'int'>
 ```
 
-## **Memahami Cara Mengambil Input Dan Menampilkan Output**
+## **Memahami Cara Mengambil Input dan Menampilkan Output**
 
 - **Mengambil Input**
 
@@ -108,18 +109,18 @@ Python sudah menyediakan fungsi `input()` untuk mengambil masukan dari keyboard.
 Contohnya
 
 ```
-kode = input()
-print(kode)
+notes = input()
+print(notes)
 ```
 Contohnya
 
 ```
-print("Laboratorium")
-print("`React\n`Django\n`MongoDB")
-kode = input("Kelas ")
-print(kode)
+print("Developer Docs and Pentesters.")
+print("`React\n`Django\n`Git\n`MongoDB")
+notes = input(" Kelas ")
+print(notes)
 ```
-Artinya, teks yang kita masukan dari keyboard akan disimpan ke dalam sebuah variabel `kode` sebagai tipe data.
+Artinya, teks yang kita masukan dari keyboard akan disimpan ke dalam sebuah variabel `notes` sebagai tipe data.
 
 - **Menampilkan Output**
 
@@ -128,37 +129,37 @@ Untuk menampilkan output, kita menggunakan fungsi `print()`. Contohnya `print("M
 Contohnya
 
 ```
-print("React, Django, MongoDB")
+print("React, Django, Git, MongoDB")
 ```
 
 ```
-kode = "React, Django, MongoDB"
-print(kode)
+notes = "React, Django, Git, MongoDB"
+print(notes)
 ```
 
 ```
-kode = "React, Django,"
-print(kode + " MongoDB")
+notes = "React, Django, Git,"
+print(notes + " MongoDB")
 ```
 
 ```
-kode = "React, Django,"
-print(kode, "MongoDB")
+notes = "React, Django, Git,"
+print(notes, "MongoDB")
 ```
 
 ```
-kode = "Laboratorium"
-print(kode + " React," + " Django," + " MongoDB.")
+notes = "React"
+print(notes + " Django," + " Git," + " MongoDB.")
 ```
 
 ```
-kode = "Laboratorium"
-print(kode, "React,", "Django,", "MongoDB.")
+notes = "React"
+print(notes, "Django,", "Git,", "MongoDB.")
 ```
 
 ## **Memahami Operator**
 
-Operator merupakan simbol - simbol yang digunakan untuk melakukan operasi tertentu.
+Operator merupakan simbol-simbol yang digunakan untuk melakukan operasi tertentu.
 
 - **Operator Aritmatika**
 
@@ -263,7 +264,7 @@ print(not(x > 3 and x < 37))
 
 ## **Memahami Percabangan**
 
-Percabangan merupakan gambaran dari alur program yang bercabang, berlogika `jika...maka...` dan istilah ini juga bisa disebut dengan struktur kondisi. Percabangan dapat membuat suatu program berpikir untuk melakukan suatu tindakan sesuai dengan kondisi yang diberikan.
+Percabangan merupakan gambaran dari alur program yang bercabang, berlogika `jika... maka...` dan istilah ini juga bisa disebut dengan struktur kondisi. Percabangan dapat membuat suatu program berpikir untuk melakukan suatu tindakan sesuai dengan kondisi yang diberikan.
 
 - **Struktur Percabangan If**
 
@@ -271,15 +272,15 @@ Percabangan if digunakan saat terdapat satu pernyataan. Kondisi if merupakan per
 
 Contohnya
 ```
-kode = "React"
+notes = "React"
 
-if (kode == "React"):
+if (notes == "React"):
 	print("Pustaka JavaScript untuk membangun antarmuka pengguna.")
 ```
 
-Jika `kode == "React"` kondisi yang dinyatakan sesuai/True maka cetak teks `"Pustaka JavaScript untuk membangun antarmuka pengguna."`.
+Jika `notes == "React"` kondisi yang dinyatakan sesuai/True maka cetak teks `"Pustaka JavaScript untuk membangun antarmuka pengguna."`.
 
-Kita menggunakan relasi sama dengan **( `==` )** untuk membandingkan isi variabel `kode`. Sedangkan tanda titik dua **( `:` )** adalah tanda untuk memulai blok kode.
+Kita menggunakan relasi sama dengan **( `==` )** untuk membandingkan isi variabel `notes`. Sedangkan tanda titik dua **( `:` )** adalah tanda untuk memulai blok kode.
 
 - **Struktur Percabangan If/Else**
 
@@ -288,16 +289,16 @@ Percabangan if/else digunakan saat terdapat dua pernyataan kondisi. Kondisi if/e
 Contohnya
 
 ```
-kode = "React"
+notes = "React"
 
-if (kode == "Django"):
+if (notes == "Django"):
 	print("Kerangka kerja web untuk perfeksionis dengan tenggat waktu.")
 
 else:
     print("Kelas tidak ditemukan.")
 ```
 
-Jika `kode == "Django"` kondisi yang dinyatakan tidak sesuai/False maka cetak teks `"Kelas tidak ditemukan."`.
+Jika `notes == "Django"` kondisi yang dinyatakan tidak sesuai/False maka cetak teks `"Kelas tidak ditemukan."`.
 
 - **Struktur Percabangan If/Elif/Else**
 
@@ -306,22 +307,25 @@ Percabangan if/elif/else digunakan ketika ada lebih dari dua pernyataan kondisi.
 Contohnya
 
 ```
-kode = "Django"
+notes = "Django"
 
-if (kode == "React"):
+if (notes == "React"):
 	print("Pustaka JavaScript untuk membangun antarmuka pengguna.")
 
-elif (kode == "Django"):
+elif (notes == "Django"):
 	print("Kerangka kerja web untuk perfeksionis dengan tenggat waktu.")
 
-elif (kode == "MongoDB"):
+elif (notes == "Git"):
+	print("Git adalah sistem kontrol versi terdistribusi.")
+
+elif (notes == "MongoDB"):
 	print("Membangun lebih cepat. Bangun lebih cerdas.")
 
 else:
     print("Kelas tidak ditemukan.")
 ```
 
-Jika `kode == "React"` kondisi yang dinyatakan tidak sesuai/False maka peryataan akan diteruskan kepada kondisi Elif untuk dieksekusi kode. Jika `kode == "Django"` kondisi yang dinyatakan sesuai/True maka cetak teks `"Kerangka kerja web untuk perfeksionis dengan tenggat waktu."`.
+Jika `notes == "React"` kondisi yang dinyatakan tidak sesuai/False maka peryataan akan diteruskan kepada kondisi elif untuk dieksekusi kode. Jika `notes == "Django"` kondisi yang dinyatakan sesuai/True maka cetak teks `"Kerangka kerja web untuk perfeksionis dengan tenggat waktu."`.
 
 ## **Memahami Perulangan**
 
@@ -335,25 +339,25 @@ Perulangan `for` disebut counted loop (perulangan yang terhitung), sementara per
 Contohnya
 
 ```
-kode = 10
+notes = 10
 
-for lab in range(kode):
-    print(lab)
+for notes_ in range(notes):
+    print(notes_)
 ```
 
-Pertama kita menentukan banyak perulangannya `kode = 10`. Variabel `lab` berfungsi untuk menampung indeks, dan fungsi `range()` berfungsi untuk membuat list dengan range dari 0 - 10.
+Pertama kita menentukan banyak perulangannya `notes = 10`. Variabel `notes_` berfungsi untuk menampung indeks, dan fungsi `range()` berfungsi untuk membuat list dengan range dari 0 - 10.
 
 Contoh Lainnya...
 ```
-kode = [1,2,3,4,5,6,7,8,9,10]
-for lab in kode:
-	print(lab)
+notes = [1,2,3,4,5,6,7,8,9,10]
+for notes_ in notes:
+	print(notes_)
 ```
 
 ```
-kode = ["React", "Django", "MongoDB"]
-for lab in kode:
-	print(lab)
+notes = ["React", "Django", "Git", "MongoDB"]
+for notes_ in notes:
+	print(notes_)
 ```
 
 - **Perulangan While**
@@ -361,29 +365,29 @@ for lab in kode:
 Contohnya
 
 ```
-kode = "Ya"
-lab = 0
+notes = "Ya"
+notes_ = 0
 
-while(kode == "Ya"):
-    lab = lab + 1
-    kode = input("Ya atau Tidak ")
+while(notes == "Ya"):
+    notes_ = notes_ + 1
+    notes = input("Ya atau Tidak ")
 
-print(lab)
+print(notes_)
 ```
 
 Pertama menentukan variabel untuk menghitung, dan menentukan kapan perulangan berhenti. Jika pengguna merespon `Tidak` atau selain `Ya` maka perulangan akan terhenti.
 
-Melakukan perulangan dengan while, kemudian menambah satu variabel `lab` setiap kali mengulang. lalu menanyakan kepada pengguna, apakah `Ya atau Tidak`.
+Melakukan perulangan dengan while, kemudian menambah satu variabel `notes_` setiap kali mengulang. lalu menanyakan kepada pengguna, apakah `Ya atau Tidak`.
 
 Setelah selesai mengulang, cetak berapa kali perulangan tersebut terjadi.
 
 Contoh Lainnya...
 
 ```
-kode = 0
-while (kode < 10):
-	print(kode)
-	kode = kode + 1
+notes = 0
+while (notes < 10):
+	print(notes)
+	notes = notes + 1
 ```
 
 ## **Memahami Struktur Data List**
@@ -397,8 +401,8 @@ List dapat kita buat seperti membuat variabel biasa, namun nilai variabelnya dii
 Contohnya
 
 ```
-kode = ["React", "Django", "MongoDB"]
-print(kode)
+notes = ["React", "Django", "Git", "MongoDB"]
+print(notes)
 ```
 
 Apabila listnya memiliki lebih dari satu isi, maka kita bisa memisahkannya dengan koma.
@@ -410,11 +414,11 @@ List memiliki nomor indeks untuk mengakses data atau isinya. Nomor indeks list s
 Contohnya
 
 ```
-kode = ["React", "Django", "MongoDB"]
-print(kode[0])
+notes = ["React", "Django", "Git" "MongoDB"]
+print(notes[0])
 ```
 
-Misalnya kita ingin mengambil isi list dari `kode` dengan isi string `React` maka indeksnya ialah `0`.
+Misalnya kita ingin mengambil isi list dari `notes` dengan isi string `React` maka indeksnya ialah `0`.
 
 ## **Memahami Struktur Data Tuple**
 
@@ -427,8 +431,8 @@ Tuple dapat kita buat seperti membuat variabel biasa, namun nilai variabelnya di
 Contohnya
 
 ```
-kode = ("React", "Django", "MongoDB")
-print(kode)
+notes = ("React", "Django", "Git", "MongoDB")
+print(notes)
 ```
 
 Apabila tuplenya memiliki lebih dari satu isi, maka kita bisa memisahkannya dengan koma.
@@ -440,11 +444,11 @@ Tuple sama seperti list, tuple juga memiliki nomor indeks untuk mengakses data a
 Contohnya
 
 ```
-kode = ("React", "Django", "MongoDB")
-print(kode[0])
+notes = ("React", "Django", "Git", "MongoDB")
+print(notes[0])
 ```
 
-Misalnya kita ingin mengambil isi tuple dari `kode` dengan isi string `React` maka indeksnya ialah `0`.
+Misalnya kita ingin mengambil isi tuple dari `notes` dengan isi string `React` maka indeksnya ialah `0`.
 
 ## **Memahami Struktur Data Dictionary**
 
@@ -453,18 +457,19 @@ Dictionary adalah struktur data yang bentuknya seperti kamus. Ada kata kunci kem
 Contohnya
 
 ```
-r = {"x": "React", "y": "Django", "l": "MongoDB"}
+notes = {"react": "Pustaka JavaScript untuk membangun antarmuka pengguna.", "django": "Kerangka kerja web untuk perfeksionis dengan tenggat waktu.", "git": "Git adalah sistem kontrol versi terdistribusi.", "mongodb": "Membangun lebih cepat. Bangun lebih cerdas.",}
 ```
 
 ```
-r = {
-    "x": "React",
-    "y": "Django",
-    "l": "MongoDB"
+notes = {
+    "react": "Pustaka JavaScript untuk membangun antarmuka pengguna.",
+    "django": "Kerangka kerja web untuk perfeksionis dengan tenggat waktu.",
+    "git": "Git adalah sistem kontrol versi terdistribusi.",
+    "mongodb": "Membangun lebih cepat. Bangun lebih cerdas.",
 }
 ```
 
-Pada contoh di atas kita membuat sebuah Dictionary `r` dengan isi data `x`, `y` dan `l`. Larutan `x`, `y` dan `l` adalah kunci (key) yang akan kita gunakan untuk mengakses nilai/isi di dalamnya.
+Pada contoh di atas kita membuat sebuah Dictionary `notes` dengan isi data `react`, `django`, `git` dan `mongodb`. Larutan `react`, `django`, `git` dan `mongodb` adalah kunci (key) yang akan kita gunakan untuk mengakses nilai(value)/isi di dalamnya.
 
 - **Membuat Dictionary**
 
@@ -497,13 +502,13 @@ Isi dari Dictionary dapat berupa:
 Contohnya
 
 ```
-r = {
-    "x": "Laboratorium",
-    "y": ["React", "Django", "MongoDB"],
-    "l": {
-        "instagram": "1337Syndicate",
-        "twitter": "1337Syndicate"
-    } 
+notes = {
+    "x": "Developer Docs and Pentesters.",
+    "y": ["React", "Django", "Git", "MongoDB"],
+    "notes_": {
+        "x_": "Developer",
+        "y_": "Pentester",
+    }, 
 }
 ```
 
@@ -516,18 +521,18 @@ Cara mengaksesnya sama seperti list. Namun kunci yang digunakan bukan angka, mel
 Contohnya
 
 ```
-r = {
-    "x": "Laboratorium",
-    "y": ["React", "Django", "MongoDB"],
-    "l": {
-        "instagram": "1337Syndicate",
-        "twitter": "1337Syndicate"
-    } 
+notes = {
+    "x": "Developer Docs and Pentesters.",
+    "y": ["React", "Django", "Git", "MongoDB"],
+    "notes_": {
+        "x_": "Developer",
+        "y_": "Pentester",
+    }, 
 }
 
-print(r["x"])
-print("Kelas", r["y"] [0])
-print("Twitter", r["l"] ["twitter"])
+print(notes["x"])
+print("Kelas", notes["y"] [0])
+print(notes["notes_"] ["x_"])
 ```
 
 ## **Memahami Fungsi**
@@ -546,22 +551,22 @@ Fungsi pada python, dibuat dengan kata kunci `def` kemudian diikuti dengan nama 
 
 Contohnya
 ```
-def kode():
-    print("React, Django, MongoDB")
+def notes():
+    print("Developer Docs and Pentesters.")
 ```
 Sama seperti blok kode yang lain, kita juga harus memberikan identasi untuk menuliskan isi fungsi.
 
 Setelah kita membuat fungsinya kita bisa memanggilnya sesuai dengan nama dari fungsi yang telah kita buat.
 
 ```
-kode()
+notes()
 ```
 
 Contohnya
 ```
-def kode():
-    print("React, Django, MongoDB")
-kode()
+def notes():
+    print("Developer Docs and Pentesters.")
+notes()
 ```
 
 - **Fungsi Memanfaatkan Parameter**
@@ -570,22 +575,22 @@ Parameter adalah variabel yang menampung nilai untuk diproses di dalam fungsi.
 
 Contohnya
 ```
-def kode(lab):
-    print(lab)
+def notes(notes_):
+    print(notes_)
 ```
-Kita membuat fungsi `kode` dengan parameter `lab`. Setelah kita membuat fungsi dengan parameternya kita bisa memanggilnya.
+Kita membuat fungsi `notes` dengan parameter `notes_`. Setelah kita membuat fungsi dengan parameternya kita bisa memanggilnya.
 
 ```
-kode("React, Django, MongoDB")
+notes("Developer Docs and Pentesters.")
 ```
 
-`"React, Django, MongoDB"` merupakan isi atau nilai dari parameter.
+`"Developer Docs and Pentesters."` merupakan isi atau nilai dari parameter.
 
 Contohnya
 ```
-def kode(lab):
-    print(lab)
-kode("React, Django, MongoDB")
+def notes(notes_):
+    print(notes_)
+notes("Developer Docs and Pentesters.")
 ```
 
 ## **Memahami Fungsi Lambda**
@@ -600,21 +605,21 @@ Lambda digunakan untuk membuat fungsi dalam satu baris ekspresi. Lambda bisa mem
 
 Contohnya
 ```
-kode = lambda lab: print(lab)
+notes = lambda notes_: print(notes_)
 ```
 
 Karena fungsi lambda tidak punya nama, jadi kita butuh variabel untuk menyimpan data dan memanggilnya. Ketika kita ingin memanggilnya kita cukup memanggil variabelnya.
 
 ```
-kode("React, Django, MongoDB")
+notes("Developer Docs and Pentesters.")
 ```
 
 Contohnya
 
 ```
-kode = lambda lab: print(lab)
+notes = lambda notes_: print(notes_)
 
-kode("React, Django, MongoDB")
+notes("Developer Docs and Pentesters.")
 ```
 
 ## **Memahami `*args` dan `**kwargs`**
@@ -629,7 +634,7 @@ Saat kita menggunakan `**kwargs` kita diharuskan membuat keyword atau kata kunci
 
 Contohnya
 ```
-kode(x = "React", y = "Django", l = "MongoDB")
+notes(x = "React", y = "Django", r = "Git", l = "MongoDB")
 ```
 
 - **Membuat `*args`**
@@ -637,9 +642,9 @@ kode(x = "React", y = "Django", l = "MongoDB")
 Contohnya
 
 ```
-def kode(*lab):
-    print(lab)
-kode("React", "Django", "MongoDB")
+def notes(*notes_):
+    print(notes_)
+notes("React", "Django", "Git", "MongoDB")
 ```
 
 - **Membuat `**kwargs`**
@@ -647,11 +652,11 @@ kode("React", "Django", "MongoDB")
 Contohnya
 
 ```
-def kode(**r):
-    print(r)
-kode(x = "React", y = "Django", l = "MongoDB")
+def notes(**notes_):
+    print(notes_)
+notes(x = "React", y = "Django", r = "Git", l = "MongoDB")
 ```
 
 ## **Didokumentasi oleh 1337Syndicate.**
 
-Dokumentasi merupakan cara kita untuk membantu diri kita dalam menyelesaikan suatu masalah. Misalnya ketika kita lupa bagaimana penulisan sintaks, struktur, logika dan penyelesaian masalah, maka dari itu dokumentasi berperan penting untuk membantu diri kita, ini adalah cara kita untuk membantu diri kita dalam menyelesaikan masalah.
+> Dokumentasi merupakan cara kita untuk membantu diri kita. Ini adalah cara kita untuk membantu diri kita dalam menyelesaikan suatu masalah.
