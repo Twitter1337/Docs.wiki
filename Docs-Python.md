@@ -21,7 +21,7 @@ String adalah teks atau kumpulan dari karakter. String dalam pemrograman biasany
 
 - **Penulisan Case**
 
-Sintaks python bersifat case sensitive, artinya teks dari `Notes` dan `notes` dibedakan.
+Sintaks python bersifat case sensitive, artinya teks dari `Notes` ini dan `notes` ini dibedakan.
 
 - **Penulisan Blok**
 
