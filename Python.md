@@ -179,9 +179,6 @@ Opeartor aritmatika termasuk dalam operator yang paling sering digunakan dalam p
 Contohnya
 
 ```
-notes = "Operator Aritmatika"
-print(notes)
-
 x = 37
 y = 11
 
@@ -209,9 +206,6 @@ Operator ini digunakan untuk membandingkan dua buah nilai. Operator ini juga dik
 Contohnya
 
 ```
-notes = "Operator Pembanding"
-print(notes)
-
 x = 37
 y = 11
 
@@ -236,14 +230,11 @@ Operator logika digunakan untuk membuat operasi logika, seperti logika AND, OR, 
 Contohnya
 
 ```
-notes = "Operator Logika"
-print(notes)
+x = 11
 
-notes_ = 11
-
-print(notes_ > 3 and notes_ < 37)
-print(notes_ > 3 or notes_ < 37)
-print(not(notes_ > 3 and notes_ < 37))
+print(x > 3 and x < 37)
+print(x > 3 or x < 37)
+print(not(x > 3 and x < 37))
 ```
 
 ## **Memahami Percabangan**
