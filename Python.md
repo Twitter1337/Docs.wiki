@@ -104,7 +104,7 @@ Contohnya
 
 - **Mengambil Input**
 
-Python sudah menyediakan fungsi `input()` untuk mengambil masukan dari keyboard. Contohnya `input("Mengambil Input ")`.
+Python sudah menyediakan fungsi `input()` untuk mengambil masukan dari keyboard. Contoh `input("Mengambil Input ")`.
 
 Contohnya
 
@@ -124,7 +124,7 @@ Artinya, teks yang kita masukan dari keyboard akan disimpan ke dalam sebuah vari
 
 - **Menampilkan Output**
 
-Untuk menampilkan output, kita menggunakan fungsi `print()`. Contohnya `print("Menampilkan Output ")`.
+Untuk menampilkan output, kita menggunakan fungsi `print()`. Contoh `print("Menampilkan Output ")`.
 
 Contohnya
 
@@ -148,12 +148,12 @@ print(notes, "MongoDB")
 ```
 
 ```
-notes = "React"
+notes = "React,"
 print(notes + " Django," + " Git," + " MongoDB.")
 ```
 
 ```
-notes = "React"
+notes = "React,"
 print(notes, "Django,", "Git,", "MongoDB.")
 ```
 
@@ -177,25 +177,17 @@ Opeartor aritmatika termasuk dalam operator yang paling sering digunakan dalam p
 Contohnya
 
 ```
+notes = "Operator Aritmatika"
+print(notes)
+
 x = 37
 y = 11
 
-# Operator Penjumlahan
-print(x + y)
-
-# Operator Pengurangan
-print(x - y)
-
-# Operator Perkalian
-print(x * y)
-
-# Operator Pembagian
-print(x / y)
-
-# Operator Sisa Bagi
-print(x % y)
-
-# Operator Pemangkatan
+print(x + y )
+print(x - y )
+print(x * y )
+print(x / y )
+print(x % y )
 print(x ** y)
 ```
 
@@ -215,25 +207,17 @@ Operator ini digunakan untuk membandingkan dua buah nilai. Operator ini juga dik
 Contohnya
 
 ```
+notes = "Operator Pembanding"
+print(notes)
+
 x = 37
 y = 11
 
-# Operator Lebih Besar
-print(x > y)
-
-# Operator Lebih Kecil
-print(x < y)
-
-# Operator Sama Dengan
+print(x > y )
+print(x < y )
 print(x == y)
-
-# Operator Tidak Sama Dengan
 print(x != y)
-
-# Operator Lebih Besar Sama Dengan
 print(x >= y)
-
-# Operator Kecil Sama Dengan
 print(x <= y)
 ```
 
@@ -250,16 +234,14 @@ Operator logika digunakan untuk membuat operasi logika, seperti logika AND, OR, 
 Contohnya
 
 ```
-x = 11
+notes = "Operator Logika"
+print(notes)
 
-# Operator Logika AND
-print(x > 3 and x < 37)
+notes_ = 11
 
-# Operator Logika OR
-print(x > 3 or x < 37)
-
-# Operator Negasi/Kebalikan
-print(not(x > 3 and x < 37))
+print(notes_ > 3 and notes_ < 37)
+print(notes_ > 3 or notes_ < 37)
+print(not(notes_ > 3 and notes_ < 37))
 ```
 
 ## **Memahami Percabangan**
