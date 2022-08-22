@@ -1,8 +1,8 @@
 # **1337SYNDICATE**
 
-<img width="960" alt="Django" src="https://user-images.githubusercontent.com/90345801/183492654-fd5e1ef8-5732-45f1-83af-08db192c8dbe.png">
+![django](https://user-images.githubusercontent.com/90345801/185997095-00a0888c-f517-4bd2-a786-d0262fca3ac6.png)
 
-## **Dokumentasi Django**
+## **Django**
 
 Didokumentasi oleh 1337Syndicate.
 
