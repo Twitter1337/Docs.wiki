@@ -1,4 +1,4 @@
-# **DOCS 1337SYNDICATE**
+# **1337SYNDICATE**
 ![ReLIFE](https://i.ibb.co/DRjkTGS/ReLIFE.jpg)
 ## **Dokumentasi Python**
 Didokumentasi oleh 1337Syndicate.
