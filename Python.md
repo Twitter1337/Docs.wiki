@@ -1,9 +1,8 @@
 # **1337SYNDICATE**
 
-## **Python**
-
 ![python](https://user-images.githubusercontent.com/90345801/185996214-f21b02dd-a080-4d94-96e4-1734961b6778.png)
 
+## **Python**
 Didokumentasi oleh 1337Syndicate.
 #
 ## **Pengenalan Python**
