@@ -3,7 +3,7 @@
 ## **Python**
 Didokumentasi oleh 1337Syndicate.
 #
-## **Pengenalan Python**
+## **Mengenal Python**
 
 Python merupakan bahasa pemrograman tingkat tinggi yang diracik oleh Guido van Rossum. Python memiliki sintaks yang mudah dibaca manusia, memiliki banyak fungsi-fungsi matematis dan juga statistis yang cocok digunakan dalam bidang artificial intelligence, machine learning, deep learning dan lain sebagainya.
 
