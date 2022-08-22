@@ -1,7 +1,5 @@
 # **1337SYNDICATE**
 
-![python](https://user-images.githubusercontent.com/90345801/185996214-f21b02dd-a080-4d94-96e4-1734961b6778.png)
-
 ## **Python**
 Didokumentasi oleh 1337Syndicate.
 #
@@ -9,9 +7,9 @@ Didokumentasi oleh 1337Syndicate.
 
 Python merupakan bahasa pemrograman tingkat tinggi yang diracik oleh Guido van Rossum. Python memiliki sintaks yang mudah dibaca manusia, memiliki banyak fungsi-fungsi matematis dan juga statistis yang cocok digunakan dalam bidang artificial intelligence, machine learning, deep learning dan lain sebagainya.
 
-## **Memahami Aturan Penulisan Sintaks**
+## **Memahami Penulisan Sintaks**
 
-Aturan penulisan sintaks pada python terbagi menjadi beberapa sub bahasan; mulai dari struktur baris kode, statemen, komentar, penugasan, indentasi, dan lain sebagainya.
+Penulisan sintaks pada python terbagi menjadi beberapa sub bahasan; mulai dari struktur baris kode, statemen, komentar, penugasan, indentasi, dan lain sebagainya.
 
 - **Penulisan Statement**
 
@@ -117,7 +115,7 @@ print(notes)
 Contohnya
 
 ```
-print("1337Syndicate\nDeveloper Docs and Pentesters.")
+print("1337Syndicate")
 print("`React\n`Django\n`Git\n`MongoDB")
 notes = input(" Kelas ")
 print(notes)
