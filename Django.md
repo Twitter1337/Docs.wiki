@@ -1,4 +1,4 @@
-# **DOCS 1337SYNDICATE**
+# **1337SYNDICATE**
 
 <img width="960" alt="Django" src="https://user-images.githubusercontent.com/90345801/183492654-fd5e1ef8-5732-45f1-83af-08db192c8dbe.png">
 
