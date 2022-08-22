@@ -8,7 +8,7 @@ Didokumentasi oleh 1337Syndicate.
 
 #
 
-## **Pengenalan Django**
+## **Mengenal Django**
 
 Kerangka kerja web untuk perfeksionis dengan tenggat waktu.
 
