@@ -78,13 +78,13 @@ Cara mengisi nilai variabel ditentukan dengan jenis datanya, misalkan untuk tipe
 Contohnya
 
 ```
-notes = "Developer Docs and Pentesters."
-notes_ = 1337
+notes = "1337Syndicate"
+notes_ = 1
 print(notes)
 print(notes_)
 ```
 
-Lingkungan `notes` dan `notes_` merupakan variabel dari tipe data string `"Developer Docs and Pentesters."` dan tipe data integer `1337`.
+Lingkungan `notes` dan `notes_` merupakan variabel dari tipe data string `"1337Syndicate"` dan tipe data integer `1`.
 
 Python akan secara otomatis mengenali jenis data atau tipe data yang disimpan dalam sebuah variabel.
 
@@ -92,8 +92,8 @@ Untuk memeriksa tipe data pada suatu variabel, kita bisa menggunakan fungsi `typ
 
 Contohnya
 ```
->>> notes = "Developer Docs and Pentesters."
->>> notes_ = 1337
+>>> notes = "1337Syndicate"
+>>> notes_ = 1
 >>> type(notes)
 <class 'str'>
 >>> type(notes_)
@@ -115,7 +115,7 @@ print(notes)
 Contohnya
 
 ```
-print("Developer Docs and Pentesters.")
+print("1337Syndicate\nDeveloper Docs and Pentesters.")
 print("`React\n`Django\n`Git\n`MongoDB")
 notes = input(" Kelas ")
 print(notes)
@@ -442,6 +442,8 @@ Contohnya
 notes = {"react": "Pustaka JavaScript untuk membangun antarmuka pengguna.", "django": "Kerangka kerja web untuk perfeksionis dengan tenggat waktu.", "git": "Git adalah sistem kontrol versi terdistribusi.", "mongodb": "Membangun lebih cepat. Bangun lebih cerdas.",}
 ```
 
+atau
+
 ```
 notes = {
     "react": "Pustaka JavaScript untuk membangun antarmuka pengguna.",
@@ -485,7 +487,7 @@ Contohnya
 
 ```
 notes = {
-    "x": "Developer Docs and Pentesters.",
+    "x": "1337Syndicate\nDeveloper Docs and Pentesters.",
     "y": ["React", "Django", "Git", "MongoDB"],
     "notes_": {
         "x_": "Developer",
@@ -504,7 +506,7 @@ Contohnya
 
 ```
 notes = {
-    "x": "Developer Docs and Pentesters.",
+    "x": "1337Syndicate\nDeveloper Docs and Pentesters.",
     "y": ["React", "Django", "Git", "MongoDB"],
     "notes_": {
         "x_": "Developer",
@@ -534,7 +536,7 @@ Fungsi pada python, dibuat dengan kata kunci `def` kemudian diikuti dengan nama 
 Contohnya
 ```
 def notes():
-    print("Developer Docs and Pentesters.")
+    print("1337Syndicate\nDeveloper Docs and Pentesters.")
 ```
 Sama seperti blok kode yang lain, kita juga harus memberikan identasi untuk menuliskan isi fungsi.
 
@@ -547,7 +549,7 @@ notes()
 Contohnya
 ```
 def notes():
-    print("Developer Docs and Pentesters.")
+    print("1337Syndicate\nDeveloper Docs and Pentesters.")
 notes()
 ```
 
@@ -563,16 +565,16 @@ def notes(notes_):
 Kita membuat fungsi `notes` dengan parameter `notes_`. Setelah kita membuat fungsi dengan parameternya kita bisa memanggilnya.
 
 ```
-notes("Developer Docs and Pentesters.")
+notes("1337Syndicate\nDeveloper Docs and Pentesters.")
 ```
 
-`"Developer Docs and Pentesters."` merupakan isi atau nilai dari parameter.
+`"1337Syndicate\nDeveloper Docs and Pentesters."` merupakan isi atau nilai dari parameter.
 
 Contohnya
 ```
 def notes(notes_):
     print(notes_)
-notes("Developer Docs and Pentesters.")
+notes("1337Syndicate\nDeveloper Docs and Pentesters.")
 ```
 
 ## **Memahami Fungsi Lambda**
@@ -593,7 +595,7 @@ notes = lambda notes_: print(notes_)
 Karena fungsi lambda tidak punya nama, jadi kita butuh variabel untuk menyimpan data dan memanggilnya. Ketika kita ingin memanggilnya kita cukup memanggil variabelnya.
 
 ```
-notes("Developer Docs and Pentesters.")
+notes("1337Syndicate\nDeveloper Docs and Pentesters.")
 ```
 
 Contohnya
@@ -601,7 +603,7 @@ Contohnya
 ```
 notes = lambda notes_: print(notes_)
 
-notes("Developer Docs and Pentesters.")
+notes("1337Syndicate\nDeveloper Docs and Pentesters.")
 ```
 
 ## **Memahami `*args` dan `**kwargs`**
