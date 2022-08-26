@@ -9,7 +9,7 @@ PyMongo adalah distribusi Python yang berisi alat untuk bekerja dengan MongoDB, 
 
 ## **Menginstal PyMongo**
 
-Menginstal PyMongo dapat di lakukan melalui perintah pip .
+Menginstal PyMongo dapat di lakukan melalui perintah pip.
 
 `pip install pymongo`
 
