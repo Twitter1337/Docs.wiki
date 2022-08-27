@@ -3,11 +3,11 @@
 ## **Python**
 Didokumentasi oleh 1337Syndicate.
 #
-## **Mengenal Python**
+## **Mengenal Bahasa Pemrograman Python**
 
 Python merupakan bahasa pemrograman tingkat tinggi yang diracik oleh Guido van Rossum. Python memiliki sintaks yang mudah dibaca manusia, memiliki banyak fungsi-fungsi matematis dan juga statistis yang cocok digunakan dalam bidang artificial intelligence, machine learning, deep learning dan lain sebagainya.
 
-## **Memahami Penulisan Sintaks**
+## **Memahami Aturan Penulisan Sintaks pada Bahasa Pemrograman Python**
 
 Penulisan sintaks pada python terbagi menjadi beberapa sub bahasan; mulai dari struktur baris kode, statemen, komentar, penugasan, indentasi, dan lain sebagainya.
 
@@ -17,7 +17,7 @@ Statement adalah sebuah intruksi atau kalimat perintah yang akan dieksekusi oleh
 
 - **Penulisan String**
 
-String adalah teks atau kumpulan dari karakter. String dalam pemrograman biasanya ditulis dengan dibungkus menggunakan tanda petik satu ( `'...'` ) ataupun tanda petik dua ( `"..."` ).
+String adalah teks atau kumpulan dari karakter. String dalam pemrograman biasanya ditulis dengan dibungkus menggunakan tanda petik tunggal ( `'...'` ) ataupun tanda petik ganda ( `"..."` ).
 
 - **Penulisan Case**
 
@@ -31,11 +31,9 @@ Blok program adalah kumpulan dari beberapa statement yang digabungkan dalam satu
 
 Komentar merupakan baris kode yang tidak akan dieksekusi. Komentar digunakan untuk memberikan informasi tambahan dan untuk menonaktifkan kode.
 
-Beberapa cara menulis komentar pada pemrograman python.
-
 Menggunakan tanda pagar `#` untuk penulisan komentar satu baris .
 
-Contohnya
+**Contohnya**
 ```
 # Komentar
 ```
@@ -67,56 +65,47 @@ Komentar
 """
 ```
 
-## **Memahami Variabel dan Tipe Data**
+## **Memahami Variabel dan Tipe Data pada Bahasa Pemrograman Python**
 
-Variabel merupakan tempat menyimpan data, sedangkan tipe data adalah jenis data yang disimpan dalam variabel.
-
-Cara mengisi nilai variabel ditentukan dengan jenis datanya, misalkan untuk tipe data teks (string) maka harus diapit dengan tanda petik ( `"..."` ). Sedangkan untuk angka (integer) dan boolean tidak perlu diapit dengan tanda petik.
+Variabel merupakan tempat menyimpan data, sedangkan tipe data adalah jenis data yang disimpan dalam variabel. Cara mengisi nilai variabel ditentukan dengan jenis datanya, misalkan untuk tipe data teks (string) maka harus diapit dengan tanda petik tunggal ( `'...'` ) ataupun tanda petik ganda ( `"..."` ). Sedangkan untuk tipe data numerik (integer, float, complex) serta boolean(True dan False atau 1 dan 0) tidak perlu diapit dengan tanda petik.
 
 - **Membuat Variabel dan Tipe Data**
 
-Contohnya
+**Contohnya**
 
 ```
-notes = "1337Syndicate"
-notes_ = 1
+notes = "Hai 1337Syndicate!"
 print(notes)
-print(notes_)
 ```
 
-Lingkungan `notes` dan `notes_` merupakan variabel dari tipe data string `"1337Syndicate"` dan tipe data integer `1`.
+Lingkungan `notes` merupakan variabel dari tipe data string `"Hai 1337Syndicate!"`.
 
 Python akan secara otomatis mengenali jenis data atau tipe data yang disimpan dalam sebuah variabel.
 
-Untuk memeriksa tipe data pada suatu variabel, kita bisa menggunakan fungsi `type()`.
+Memeriksa tipe data pada suatu variabel, kita bisa menggunakan fungsi `type()`.
 
-Contohnya
+**Contohnya**
+
 ```
->>> notes = "1337Syndicate"
->>> notes_ = 1
->>> type(notes)
-<class 'str'>
->>> type(notes_)
-<class 'int'>
+notes = "Hai 1337Syndicate!"
+print(type(notes))
 ```
 
-## **Memahami Cara Mengambil Input dan Menampilkan Output**
+## **Memahami Cara Mengambil Input dan Menampilkan Output pada Bahasa Pemrograman Python**
 
 - **Mengambil Input**
 
-Python sudah menyediakan fungsi `input()` untuk mengambil masukan dari keyboard. Contoh `input("Mengambil Input ")`.
-
-Contohnya
+Python sudah menyediakan fungsi `input()` untuk mengambil masukan dari keyboard.
 
 ```
 notes = input()
 print(notes)
 ```
-Contohnya
+**Contohnya**
 
 ```
 print("1337Syndicate")
-print("`React\n`Django\n`Git\n`MongoDB")
+print("`React\n`Node.js\n`Django\n`Git\n`MongoDB")
 notes = input(" Kelas ")
 print(notes)
 ```
@@ -124,37 +113,17 @@ Artinya, teks yang kita masukan dari keyboard akan disimpan ke dalam sebuah vari
 
 - **Menampilkan Output**
 
-Untuk menampilkan output, kita menggunakan fungsi `print()`. Contoh `print("Menampilkan Output ")`.
+Bagaimana cara untuk menampilkan output?, kita menggunakan fungsi `print()`.
 
-Contohnya
-
-```
-print("React, Django, Git, MongoDB")
-```
+**Contohnya**
 
 ```
-notes = "React, Django, Git, MongoDB"
+print("Hai 1337Syndicate!")
+```
+
+```
+notes = "Hai 1337Syndicate!"
 print(notes)
-```
-
-```
-notes = "React, Django, Git,"
-print(notes + " MongoDB")
-```
-
-```
-notes = "React, Django, Git,"
-print(notes, "MongoDB")
-```
-
-```
-notes = "React,"
-print(notes + " Django," + " Git," + " MongoDB.")
-```
-
-```
-notes = "React,"
-print(notes, "Django,", "Git,", "MongoDB.")
 ```
 
 ## **Memahami Operator**
@@ -174,18 +143,13 @@ Opeartor aritmatika termasuk dalam operator yang paling sering digunakan dalam p
 | Sisa Bagi        | %                |
 | Pemangkatan      | **               |
 
-Contohnya
+**Contohnya**
 
 ```
-x = 37
-y = 11
+x = 1
+y = 1
 
-print(x + y )
-print(x - y )
-print(x * y )
-print(x / y )
-print(x % y )
-print(x ** y)
+print(x % y)
 ```
 
 - **Operator Pembanding**
@@ -201,18 +165,13 @@ Operator ini digunakan untuk membandingkan dua buah nilai. Operator ini juga dik
 | Lebih Besar Sama Dengan       | >=               |
 | Lebih Kecil Sama Dengan       | <=               |
 
-Contohnya
+**Contohnya**
 
 ```
-x = 37
-y = 11
+x = 1
+y = 1
 
-print(x > y )
-print(x < y )
 print(x == y)
-print(x != y)
-print(x >= y)
-print(x <= y)
 ```
 
 - **Operator Logika**
@@ -221,29 +180,27 @@ Operator logika digunakan untuk membuat operasi logika, seperti logika AND, OR, 
 
 | Operator                      | Simbol           |
 | ----------------              | ---------------- |
-| Logika AND                    | and              |
-| Logika OR                     | or               |
-| Negasi/Kebalikan              | not              |
+| AND                    | and              |
+| OR                     | or               |
+| NOT              | not              |
 
-Contohnya
+**Contohnya**
 
 ```
-x = 11
+x = 13
 
-print(x > 3 and x < 37)
 print(x > 3 or x < 37)
-print(not(x > 3 and x < 37))
 ```
 
-## **Memahami Percabangan**
+## **Memahami Percabangan pada Bahasa Pemrograman Python**
 
 Percabangan merupakan gambaran dari alur program yang bercabang, berlogika `jika... maka...` dan istilah ini juga bisa disebut dengan struktur kondisi. Percabangan dapat membuat suatu program berpikir untuk melakukan suatu tindakan sesuai dengan kondisi yang diberikan.
 
 - **Struktur Percabangan If**
 
-Percabangan if digunakan saat terdapat satu pernyataan. Kondisi if merupakan percabangan yang digunakan untuk menentukan tindakan apa yang dilakukan sesuai dengan kondisi tertentu. Kondisi if menyatakan tindakan untuk kondisi True.
+Percabangan if digunakan saat terdapat satu pernyataan. Kondisi if merupakan percabangan yang digunakan untuk menentukan tindakan apa yang dilakukan sesuai dengan kondisi tertentu. Kondisi if menyatakan tindakan ketika suatu kondisi dinyatakan True.
 
-Contohnya
+**Contohnya**
 ```
 notes = "React"
 
@@ -257,9 +214,9 @@ Kita menggunakan relasi sama dengan **( `==` )** untuk membandingkan isi variabe
 
 - **Struktur Percabangan If/Else**
 
-Percabangan if/else digunakan saat terdapat dua pernyataan kondisi. Kondisi if/else merupakan percabangan yang tidak hanya digunakan untuk menentukan tindakan berdasarkan suatu kondisi tertentu, tetapi juga menentukan tindakan jika kondisi yang dinyatakan tidak sesuai.
+Percabangan if/else digunakan saat terdapat dua pernyataan kondisi. Kondisi if/else merupakan percabangan yang tidak hanya digunakan untuk menentukan tindakan berdasarkan suatu kondisi tertentu, tetapi juga menentukan tindakan jika kondisi yang dinyatakan tidak sesuai/False.
 
-Contohnya
+**Contohnya**
 
 ```
 notes = "React"
@@ -275,9 +232,9 @@ Jika `notes == "Django"` kondisi yang dinyatakan tidak sesuai/False maka cetak t
 
 - **Struktur Percabangan If/Elif/Else**
 
-Percabangan if/elif/else digunakan ketika ada lebih dari dua pernyataan kondisi. Kata kunci elif artinya else if, fungsinya untuk membuat kondisi/logika tambahan apabila kondisi if dinyatakan tidak sesuai/False maka peryataan akan diteruskan kepada kondisi elif sebelum di teruskan kepada else untuk dieksekusi kode.
+Percabangan if/elif/else digunakan ketika ada lebih dari dua pernyataan kondisi. Kata kunci elif artinya else if, fungsinya untuk membuat kondisi atau logika tambahan apabila kondisi if dinyatakan tidak sesuai/False maka peryataan akan diteruskan kepada kondisi elif sebelum di teruskan kepada kondisi else.
 
-Contohnya
+**Contohnya**
 
 ```
 notes = "Django"
@@ -285,11 +242,14 @@ notes = "Django"
 if (notes == "React"):
 	print("Pustaka JavaScript untuk membangun antarmuka pengguna.")
 
+elif (notes == "Node.js"):
+	print("Node.js runtime JavaScript.")
+
 elif (notes == "Django"):
 	print("Kerangka kerja web untuk perfeksionis dengan tenggat waktu.")
 
 elif (notes == "Git"):
-	print("Git adalah sistem kontrol versi terdistribusi.")
+	print("Git sistem kontrol versi terdistribusi.")
 
 elif (notes == "MongoDB"):
 	print("Membangun lebih cepat. Bangun lebih cerdas.")
@@ -298,18 +258,17 @@ else:
     print("Kelas tidak ditemukan.")
 ```
 
-Jika `notes == "React"` kondisi yang dinyatakan tidak sesuai/False maka peryataan akan diteruskan kepada kondisi elif untuk dieksekusi kode. Jika `notes == "Django"` kondisi yang dinyatakan sesuai/True maka cetak teks `"Kerangka kerja web untuk perfeksionis dengan tenggat waktu."`.
+Jika `notes == "React"` kondisi yang dinyatakan tidak sesuai/False maka peryataan akan diteruskan kepada kondisi elif. Jika `notes == "Node.js"` kondisi yang dinyatakan tidak sesuai/False maka peryataan akan diteruskan lagi kepada kondisi elif untuk dinyatakan kembali. Jika `notes == "Django"` kondisi yang dinyatakan sesuai/True maka cetak teks `"Kerangka kerja web untuk perfeksionis dengan tenggat waktu."`.
 
-## **Memahami Perulangan**
+## **Memahami Perulangan pada Bahasa Pemrograman Python**
 
-Perualangan dalam bahasa pemrograman berfungsi menyuruh komputer melakukan sesuatu secara berulang-ulang. Perualangan dalam bahasa pemrograman python, yaitu perulangan dengan `for` dan `while`.
+Perualangan dalam bahasa pemrograman berfungsi untuk memerintahkan komputer melakukan sesuatu secara berulang-ulang. Perualangan dalam bahasa pemrograman python, yaitu perulangan `for` dan `while`.
 
-
-Perulangan for disebut counted loop (perulangan yang terhitung), sementara perulangan while disebut uncounted loop (perulangan yang tak terhitung). Perbedaannya adalah perulangan for biasanya digunakan untuk mengulangi kode yang sudah diketahui banyak perulangannya. Sementara while untuk perulangan yang memiliki syarat dan tidak tentu berapa banyak perulangannya.
+Perulangan `for` disebut `counted loop` (perulangan yang telah ditentukan), sementara perulangan `while` disebut `uncounted loop` (perulangan yang tidak ditentukan).
 
 - **Perulangan For**
 
-Contohnya
+**Contohnya**
 
 ```
 notes = 10
@@ -320,7 +279,7 @@ for notes_ in range(notes):
 
 Pertama kita menentukan banyak perulangannya `notes = 10`. Variabel `notes_` berfungsi untuk menampung indeks, dan fungsi `range()` berfungsi untuk membuat list dengan range dari 0 - 10.
 
-Contoh Lainnya...
+**Contoh Lainnya...**
 ```
 notes = [1,2,3,4,5,6,7,8,9,10]
 for notes_ in notes:
@@ -328,14 +287,14 @@ for notes_ in notes:
 ```
 
 ```
-notes = ["React", "Django", "Git", "MongoDB"]
+notes = ["React", "Node.js", "Django", "Git", "MongoDB"]
 for notes_ in notes:
 	print(notes_)
 ```
 
 - **Perulangan While**
 
-Contohnya
+**Contohnya**
 
 ```
 notes = "Ya"
@@ -354,7 +313,7 @@ Melakukan perulangan dengan while, kemudian menambah satu variabel `notes_` seti
 
 Setelah selesai mengulang, cetak berapa kali perulangan tersebut terjadi.
 
-Contoh Lainnya...
+**Contoh Lainnya...**
 
 ```
 notes = 0
@@ -363,7 +322,7 @@ while (notes < 10):
 	notes = notes + 1
 ```
 
-## **Memahami Struktur Data List**
+## **Memahami Struktur Data List pada Bahasa Pemrograman Python**
 
 List adalah struktur data pada python yang mampu menyimpan lebih dari satu data.
 
@@ -371,10 +330,10 @@ List adalah struktur data pada python yang mampu menyimpan lebih dari satu data.
 
 List dapat kita buat seperti membuat variabel biasa, namun nilai variabelnya diisi dengan tanda kurung siku ( `[...]` ).
 
-Contohnya
+**Contohnya**
 
 ```
-notes = ["React", "Django", "Git", "MongoDB"]
+notes = ["React", "Node.js", "Django", "Git", "MongoDB"]
 print(notes)
 ```
 
@@ -384,16 +343,16 @@ Apabila listnya memiliki lebih dari satu isi, maka kita bisa memisahkannya denga
 
 List memiliki nomor indeks untuk mengakses data atau isinya. Nomor indeks list selalu dimulai dari nol ( `0` ). Nomor indeks ini yang kita butuhkan untuk mengambil isi dari list.
 
-Contohnya
+**Contohnya**
 
 ```
-notes = ["React", "Django", "Git" "MongoDB"]
+notes = ["React", "Node.js", "Django", "Git" "MongoDB"]
 print(notes[0])
 ```
 
 Misalnya kita ingin mengambil isi list dari `notes` dengan isi string `React` maka indeksnya ialah `0`.
 
-## **Memahami Struktur Data Tuple**
+## **Memahami Struktur Data Tuple pada Bahasa Pemrograman Python**
 
 Tuple adalah struktur data pada python yang mampu menyimpan lebih dari satu data. Tuple bersifat immutable, artinya isi tuple tidak bisa kita ubah dan hapus.
 
@@ -401,10 +360,10 @@ Tuple adalah struktur data pada python yang mampu menyimpan lebih dari satu data
 
 Tuple dapat kita buat seperti membuat variabel biasa, namun nilai variabelnya diisi dengan tanda kurung lengkung ( `(...)` ).
 
-Contohnya
+**Contohnya**
 
 ```
-notes = ("React", "Django", "Git", "MongoDB")
+notes = ("React", "Node.js", "Django", "Git", "MongoDB")
 print(notes)
 ```
 
@@ -414,37 +373,32 @@ Apabila tuplenya memiliki lebih dari satu isi, maka kita bisa memisahkannya deng
 
 Tuple sama seperti list, tuple juga memiliki nomor indeks untuk mengakses data atau isinya. Nomor indeks tuple selalu dimulai dari nol ( `0` ). Nomor indeks ini yang kita butuhkan untuk mengambil isi dari tuple.
 
-Contohnya
+**Contohnya**
 
 ```
-notes = ("React", "Django", "Git", "MongoDB")
+notes = ("React", "Node.js", "Django", "Git", "MongoDB")
 print(notes[0])
 ```
 
 Misalnya kita ingin mengambil isi tuple dari `notes` dengan isi string `React` maka indeksnya ialah `0`.
 
-## **Memahami Struktur Data Dictionary**
+## **Memahami Struktur Data Dictionary pada Bahasa Pemrograman Python**
 
-Dictionary adalah struktur data yang bentuknya seperti kamus. Ada kata kunci kemudian ada nilainya. Kata kunci harus unik, sedangkan nilai boleh diisi dengan apa saja.
+Dictionary adalah struktur data yang bentuknya seperti kamus. Ada kata kunci (key) kemudian ada nilainya (value). Kata kunci harus unik, sedangkan nilai boleh diisi dengan apa saja.
 
-Contohnya
-
-```
-notes = {"react": "Pustaka JavaScript untuk membangun antarmuka pengguna.", "django": "Kerangka kerja web untuk perfeksionis dengan tenggat waktu.", "git": "Git adalah sistem kontrol versi terdistribusi.", "mongodb": "Membangun lebih cepat. Bangun lebih cerdas.",}
-```
-
-atau
+**Contohnya**
 
 ```
 notes = {
     "react": "Pustaka JavaScript untuk membangun antarmuka pengguna.",
+    "node.js":"Node.js runtime JavaScript.",
     "django": "Kerangka kerja web untuk perfeksionis dengan tenggat waktu.",
-    "git": "Git adalah sistem kontrol versi terdistribusi.",
+    "git": "Git sistem kontrol versi terdistribusi.",
     "mongodb": "Membangun lebih cepat. Bangun lebih cerdas.",
 }
 ```
 
-Pada contoh di atas kita membuat sebuah Dictionary `notes` dengan isi data `react`, `django`, `git` dan `mongodb`. Larutan `react`, `django`, `git` dan `mongodb` adalah kunci (key) yang akan kita gunakan untuk mengakses nilai(value)/isi di dalamnya.
+Pada contoh di atas kita membuat sebuah Dictionary `notes` dengan kata kunci  `react`, `node.js`, `django`, `git` dan `mongodb`. Kata kunci (key) dari `react`, `node.js`, `django`, `git` dan `mongodb` akan kita gunakan untuk mengakses nilai (value) atau isi di dalamnya.
 
 - **Membuat Dictionary**
 
@@ -462,9 +416,11 @@ Antara key dan value dipisah dengan titik dua ( `:` ) dan apabila terdapat lebih
 
 Isi dari Dictionary dapat berupa:
 
-` String
+` Teks(String)
 
-` Integer
+` Numerik(Integer, Float, Complex)
+
+`Boolean
 
 ` List
 
@@ -474,12 +430,12 @@ Isi dari Dictionary dapat berupa:
 
 ` dsb.
 
-Contohnya
+**Contohnya**
 
 ```
 notes = {
     "x": "1337Syndicate\nDeveloper Docs and Pentesters.",
-    "y": ["React", "Django", "Git", "MongoDB"],
+    "y": ["React", "Node.js", "Django", "Git", "MongoDB"],
     "notes_": {
         "x_": "Developer",
         "y_": "Pentester",
@@ -493,12 +449,12 @@ Kita sudah tahu cara membuat Dictionary, sekarang bagaimana cara mengaksesnya?
 
 Cara mengaksesnya sama seperti list. Namun kunci yang digunakan bukan angka, melainkan keyword yang sudah kita tentukan di dalam Dictionarynya.
 
-Contohnya
+**Contohnya**
 
 ```
 notes = {
-    "x": "1337Syndicate\nDeveloper Docs and Pentesters.",
-    "y": ["React", "Django", "Git", "MongoDB"],
+    "x": "Hai 1337Syndicate!",
+    "y": ["React", "Node.js", "Django", "Git", "MongoDB"],
     "notes_": {
         "x_": "Developer",
         "y_": "Pentester",
@@ -507,16 +463,16 @@ notes = {
 
 print(notes["x"])
 print("Kelas", notes["y"] [0])
-print(notes["notes_"] ["x_"])
+print("Status", notes["notes_"] ["x_"])
 ```
 
-## **Memahami Fungsi**
+## **Memahami Fungsi pada Bahasa Pemrograman Python**
 
 Pada pembuatan program yang kompleks dan memiliki banyak fitur, kita diharuskan menggunakan fungsi.
 
 Kenapa memangnya kalau tidak menggunakan fungsi?
 
-Bisa jadi kita akan kerepotan menulis kode programnya, karena banyak yang harus ditulis dan kode akan menjadi sulit dibaca dan dirawat (maintenance).
+Bisa jadi kita akan kerepotan menulis kode programnya, karena banyak yang harus ditulis dan kode akan menjadi sulit dibaca dan dirawat.
 
 Dengan fungsi, kita dapat memecah program besar menjadi sub program yang lebih sederhana. Masing - masing fitur pada program dapat kita buat dalam satu fungsi. Pada saat kita membutuhkan fitur tersebut, kita tinggal panggil fungsinya saja.
 
@@ -524,10 +480,11 @@ Dengan fungsi, kita dapat memecah program besar menjadi sub program yang lebih s
 
 Fungsi pada python, dibuat dengan kata kunci `def` kemudian diikuti dengan nama fungsinya.
 
-Contohnya
+**Contohnya**
+
 ```
 def notes():
-    print("1337Syndicate\nDeveloper Docs and Pentesters.")
+    print("Hai 1337Syndicate!")
 ```
 Sama seperti blok kode yang lain, kita juga harus memberikan identasi untuk menuliskan isi fungsi.
 
@@ -537,10 +494,10 @@ Setelah kita membuat fungsinya kita bisa memanggilnya sesuai dengan nama dari fu
 notes()
 ```
 
-Contohnya
+**Contohnya**
 ```
 def notes():
-    print("1337Syndicate\nDeveloper Docs and Pentesters.")
+    print("Hai 1337Syndicate!")
 notes()
 ```
 
@@ -548,7 +505,7 @@ notes()
 
 Parameter adalah variabel yang menampung nilai untuk diproses di dalam fungsi.
 
-Contohnya
+**Contohnya**
 ```
 def notes(notes_):
     print(notes_)
@@ -556,19 +513,19 @@ def notes(notes_):
 Kita membuat fungsi `notes` dengan parameter `notes_`. Setelah kita membuat fungsi dengan parameternya kita bisa memanggilnya.
 
 ```
-notes("1337Syndicate\nDeveloper Docs and Pentesters.")
+notes("Hai 1337Syndicate!")
 ```
 
-`"1337Syndicate\nDeveloper Docs and Pentesters."` merupakan isi atau nilai dari parameter.
+`"Hai 1337Syndicate"` merupakan isi atau nilai dari parameter.
 
-Contohnya
+**Contohnya**
 ```
 def notes(notes_):
     print(notes_)
-notes("1337Syndicate\nDeveloper Docs and Pentesters.")
+notes("Hai 1337Syndicate!")
 ```
 
-## **Memahami Fungsi Lambda**
+## **Memahami Fungsi Lambda pada Bahasa Pemrograman Python**
 
 Lambda di python adalah sebuah ekspresi untuk membuat fungsi. Lambda sendiri berasal dari teori kalkulus, yakni Lambda Calculus yang dikenalkan oleh Alonzo Church di tahun 1930.
 
@@ -578,7 +535,7 @@ Berkat lambda, kita bisa membuat fungsi tanpa nama atau dikenal juga dengan anon
 
 Lambda digunakan untuk membuat fungsi dalam satu baris ekspresi. Lambda bisa memiliki lebih dari satu argumen atau parameter, tapi hanya bisa memiliki satu ekspresi atau isi.
 
-Contohnya
+**Contohnya**
 ```
 notes = lambda notes_: print(notes_)
 ```
@@ -586,18 +543,18 @@ notes = lambda notes_: print(notes_)
 Karena fungsi lambda tidak punya nama, jadi kita butuh variabel untuk menyimpan data dan memanggilnya. Ketika kita ingin memanggilnya kita cukup memanggil variabelnya.
 
 ```
-notes("1337Syndicate\nDeveloper Docs and Pentesters.")
+notes("Hai 1337Syndicate!")
 ```
 
-Contohnya
+**Contohnya**
 
 ```
 notes = lambda notes_: print(notes_)
 
-notes("1337Syndicate\nDeveloper Docs and Pentesters.")
+notes("Hai 1337Syndicate!")
 ```
 
-## **Memahami `*args` dan `**kwargs`**
+## **Memahami `*args` dan `**kwargs` pada Bahasa Pemrograman Python**
 
 `*args` dan `**kwargs` sebenarnya adalah sebuah variabel. Variabel ini memiliki kemampuan khusus karena ada tanda bintang ( `*` ) di depannya.
 
@@ -607,29 +564,29 @@ Perbedaan yang paling terlihat adalah dari jumlah tanda bintangnya. `*args` meng
 
 Saat kita menggunakan `**kwargs` kita diharuskan membuat keyword atau kata kunci ke dalam parameternya.
 
-Contohnya
+**Contohnya**
 ```
-notes(x = "React", y = "Django", r = "Git", l = "MongoDB")
+notes(x = "React", y = "Node.js", z = "Django", r = "Git", l = "MongoDB")
 ```
 
 - **Membuat `*args`**
 
-Contohnya
+**Contohnya**
 
 ```
 def notes(*notes_):
     print(notes_)
-notes("React", "Django", "Git", "MongoDB")
+notes("React", "Node.js", "Django", "Git", "MongoDB")
 ```
 
 - **Membuat `**kwargs`**
 
-Contohnya
+**Contohnya**
 
 ```
 def notes(**notes_):
     print(notes_)
-notes(x = "React", y = "Django", r = "Git", l = "MongoDB")
+notes(x = "React", y = "Node.js", z = "Django", r = "Git", l = "MongoDB")
 ```
 
 ## **Didokumentasi oleh 1337Syndicate.**
