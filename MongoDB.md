@@ -605,5 +605,3 @@ for notes in mongoresult:
 ```
 
 ## **Didokumentasi oleh 1337Syndicate.**
-
-> Dokumentasi merupakan cara kita untuk membantu diri kita. Ini adalah cara kita untuk membantu diri kita dalam menyelesaikan suatu masalah.
