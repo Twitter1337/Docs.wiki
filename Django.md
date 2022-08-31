@@ -598,5 +598,3 @@ def about(request):
 ![Django](https://user-images.githubusercontent.com/90345801/183509939-00ff23d7-914a-433a-b98a-673c323b6e73.png)
 
 ## **Didokumentasi oleh 1337Syndicate**
-
-> Dokumentasi merupakan cara kita untuk membantu diri kita. Ini adalah cara kita untuk membantu diri kita dalam menyelesaikan suatu masalah.
